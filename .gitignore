@@ -1,0 +1,7 @@
+out/
+*.apk
+*.p12
+*.jks
+__pycache__/
+.env
+.env.*
